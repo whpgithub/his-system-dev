@@ -18,6 +18,7 @@ import static nsu.edu.his.entity.table.ConsumeTableDef.CONSUME;
  * @Classname ConsumeServiceImpl
  * @Description 医技/药房订单service实现类
  */
+@Service
 public class ConsumeServiceImpl extends ServiceImpl<ConsumeMapper, Consume> implements ConsumeService {
 
     @Autowired
